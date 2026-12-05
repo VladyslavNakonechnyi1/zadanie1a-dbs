@@ -1,0 +1,42 @@
+name: movielens_dbt
+version: '1.0.0'
+profile: movielens_dbt
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+vars:
+  bronze_schema: public
+
+models:
+  movielens_dbt:
+    staging:
+      +materialized: view
+      +schema: silver
+    marts:
+      +materialized: table
+      +schema: gold
+    reporting:
+      +materialized: view
+      +schema: reporting
+
+northwind_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: postgres
+      password: Huibobra888
+      dbname: northwind_dbt
+      schema: public
+      threads: 4

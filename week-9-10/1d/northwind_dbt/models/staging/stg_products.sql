@@ -1,0 +1,7 @@
+SELECT productid                AS product_id,
+       TRIM(productname)        AS product_name,
+       supplierid               AS supplier_id,
+       categoryid               AS category_id,
+       NULLIF(TRIM(unit), '')   AS unit,
+       price                    AS unit_price
+FROM {{ source('bronze', 'products') }}

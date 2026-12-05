@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: stg_ratings
+    columns:
+      - name: rating_id
+        data_tests: [unique, not_null]
+  - name: stg_users
+    columns:
+      - name: user_id
+        data_tests: [unique, not_null]
+  - name: stg_movies
+    columns:
+      - name: movie_id
+        data_tests: [unique, not_null]
+  - name: stg_occupations
+    columns:
+      - name: occupation_id
+        data_tests: [unique, not_null]
+  - name: stg_age_group
+    columns:
+      - name: age_group_id
+        data_tests: [unique, not_null]
+  - name: stg_genres
+    columns:
+      - name: genre_id
+        data_tests: [unique, not_null]
+  - name: stg_genres_movies
+    columns:
+      - name: genre_movie_id
+        data_tests: [unique, not_null]

@@ -1,0 +1,1586 @@
+[0m23:49:15.211112 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C71B776840>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C7195E9790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C719D0B680>]}
+
+
+============================== 23:49:15.217172 | 6681f83f-13a9-4b92-9f60-124d4e49bdd5 ==============================
+[0m23:49:15.217172 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m23:49:15.218172 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\VLADO\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'C:\\Users\\VLADO\\Vladyslav\\Nakonechnyi\\DBS\\week-9-10\\1c\\movielens_dbt\\logs'}
+[0m23:49:15.218700 [debug] [MainThread]: Tracking: tracking
+[0m23:49:15.247169 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m23:49:15.248169 [info ] [MainThread]: python version: 3.12.10
+[0m23:49:15.248169 [info ] [MainThread]: python path: C:\Users\VLADO\Vladyslav\Nakonechnyi\DBS\week-9-10\1c\movielens_dbt\.venv\Scripts\python.exe
+[0m23:49:15.249169 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m23:49:15.318039 [info ] [MainThread]: Using profiles dir at C:\Users\VLADO\.dbt
+[0m23:49:15.319041 [info ] [MainThread]: Using profiles.yml file at C:\Users\VLADO\.dbt\profiles.yml
+[0m23:49:15.320042 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\VLADO\Vladyslav\Nakonechnyi\DBS\week-9-10\1c\movielens_dbt\dbt_project.yml
+[0m23:49:15.321040 [info ] [MainThread]: adapter type: postgres
+[0m23:49:15.322045 [info ] [MainThread]: adapter version: 1.11.0
+[0m23:49:15.447031 [info ] [MainThread]: Configuration:
+[0m23:49:15.447031 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:49:15.448027 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:49:15.448027 [info ] [MainThread]: Required dependencies:
+[0m23:49:15.449027 [debug] [MainThread]: Executing "git --help"
+[0m23:49:15.513771 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:49:15.514276 [debug] [MainThread]: STDERR: "b''"
+[0m23:49:15.514276 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:49:15.515282 [info ] [MainThread]: Connection:
+[0m23:49:15.515282 [info ] [MainThread]:   host: localhost
+[0m23:49:15.515282 [info ] [MainThread]:   port: 5432
+[0m23:49:15.516288 [info ] [MainThread]:   user: postgres
+[0m23:49:15.516288 [info ] [MainThread]:   database: movielens
+[0m23:49:15.517287 [info ] [MainThread]:   schema: public
+[0m23:49:15.517287 [info ] [MainThread]:   connect_timeout: 10
+[0m23:49:15.517287 [info ] [MainThread]:   role: None
+[0m23:49:15.518287 [info ] [MainThread]:   search_path: None
+[0m23:49:15.518287 [info ] [MainThread]:   keepalives_idle: 0
+[0m23:49:15.518287 [info ] [MainThread]:   sslmode: None
+[0m23:49:15.519287 [info ] [MainThread]:   sslcert: None
+[0m23:49:15.519287 [info ] [MainThread]:   sslkey: None
+[0m23:49:15.520289 [info ] [MainThread]:   sslrootcert: None
+[0m23:49:15.520289 [info ] [MainThread]:   application_name: dbt
+[0m23:49:15.521288 [info ] [MainThread]:   autocommit: False
+[0m23:49:15.521288 [info ] [MainThread]:   retries: 1
+[0m23:49:15.522300 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m23:49:15.865520 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m23:49:15.955408 [debug] [MainThread]: Using postgres connection "debug"
+[0m23:49:15.956413 [debug] [MainThread]: On debug: select 1 as id
+[0m23:49:15.956413 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:49:16.013937 [debug] [MainThread]: SQL status: SELECT 1 in 0.058 seconds
+[0m23:49:16.015388 [debug] [MainThread]: On debug: Close
+[0m23:49:16.015943 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:49:16.015943 [info ] [MainThread]: [32mAll checks passed![0m
+[0m23:49:16.016944 [debug] [MainThread]: Command `dbt debug` succeeded at 23:49:16.016944 after 0.95 seconds
+[0m23:49:16.017944 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:49:16.017944 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C719619F40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C71961AEA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C719619D90>]}
+[0m23:49:16.017944 [debug] [MainThread]: Flushing usage events
+[0m23:49:16.877912 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:49:24.130182 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E46AF7DA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4A2FB440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4A2FB560>]}
+
+
+============================== 23:49:24.137205 | d1fed6cd-d5e6-4399-8cae-d5a3c9bae47e ==============================
+[0m23:49:24.137205 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m23:49:24.137205 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\VLADO\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt build', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\VLADO\\Vladyslav\\Nakonechnyi\\DBS\\week-9-10\\1c\\movielens_dbt\\logs'}
+[0m23:49:24.138205 [debug] [MainThread]: Tracking: tracking
+[0m23:49:24.384815 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4C234440>]}
+[0m23:49:24.464555 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E49C46090>]}
+[0m23:49:24.466568 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m23:49:24.904685 [debug] [MainThread]: checksum: c6aa84d29227a8c913304259e00140b8195a6a333790318e2d0be4e76a7cd7c8, vars: {}, profile: movielens_dbt, target: dev, version: 1.13.0b1
+[0m23:49:24.905686 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m23:49:24.906684 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4C31DB50>]}
+[0m23:49:27.424685 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4C850890>]}
+[0m23:49:27.535748 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\VLADO\Vladyslav\Nakonechnyi\DBS\week-9-10\1c\movielens_dbt\target\manifest.json
+[0m23:49:27.539234 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\VLADO\Vladyslav\Nakonechnyi\DBS\week-9-10\1c\movielens_dbt\target\semantic_manifest.json
+[0m23:49:27.570115 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\VLADO\Vladyslav\Nakonechnyi\DBS\week-9-10\1c\movielens_dbt\target\osi_document.json
+[0m23:49:27.621188 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4CB22B10>]}
+[0m23:49:27.621188 [info ] [MainThread]: Found 15 models, 14 data tests, 7 sources, 480 macros
+[0m23:49:27.625347 [info ] [MainThread]: 
+[0m23:49:27.626296 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:49:27.626296 [info ] [MainThread]: 
+[0m23:49:27.627295 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m23:49:27.632295 [debug] [ThreadPool]: Acquiring new postgres connection 'list_movielens'
+[0m23:49:27.642328 [debug] [ThreadPool]: Acquiring new postgres connection 'list_movielens'
+[0m23:49:27.644533 [debug] [ThreadPool]: Acquiring new postgres connection 'list_movielens'
+[0m23:49:27.735453 [debug] [ThreadPool]: Using postgres connection "list_movielens"
+[0m23:49:27.736451 [debug] [ThreadPool]: On list_movielens: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "connection_name": "list_movielens"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m23:49:27.736451 [debug] [ThreadPool]: Using postgres connection "list_movielens"
+[0m23:49:27.737451 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:49:27.737451 [debug] [ThreadPool]: Using postgres connection "list_movielens"
+[0m23:49:27.737451 [debug] [ThreadPool]: On list_movielens: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "connection_name": "list_movielens"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m23:49:27.738457 [debug] [ThreadPool]: On list_movielens: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "connection_name": "list_movielens"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m23:49:27.738457 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:49:27.739450 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:49:27.818865 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.080 seconds
+[0m23:49:27.819865 [debug] [ThreadPool]: On list_movielens: Close
+[0m23:49:27.820865 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.082 seconds
+[0m23:49:27.822877 [debug] [ThreadPool]: On list_movielens: Close
+[0m23:49:27.828892 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.091 seconds
+[0m23:49:27.829892 [debug] [ThreadPool]: On list_movielens: Close
+[0m23:49:27.830890 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_movielens, now create_movielens_public_reporting)
+[0m23:49:27.831892 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_movielens, now create_movielens_public_gold)
+[0m23:49:27.831892 [debug] [ThreadPool]: Creating schema "database: "movielens"
+schema: "public_reporting"
+"
+[0m23:49:27.831892 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_movielens, now create_movielens_public_silver)
+[0m23:49:27.831892 [debug] [ThreadPool]: Creating schema "database: "movielens"
+schema: "public_gold"
+"
+[0m23:49:27.837830 [debug] [ThreadPool]: Using postgres connection "create_movielens_public_reporting"
+[0m23:49:27.838760 [debug] [ThreadPool]: Creating schema "database: "movielens"
+schema: "public_silver"
+"
+[0m23:49:27.839759 [debug] [ThreadPool]: Using postgres connection "create_movielens_public_gold"
+[0m23:49:27.839759 [debug] [ThreadPool]: On create_movielens_public_reporting: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "connection_name": "create_movielens_public_reporting"} */
+create schema if not exists "public_reporting"
+[0m23:49:27.840760 [debug] [ThreadPool]: Using postgres connection "create_movielens_public_silver"
+[0m23:49:27.840760 [debug] [ThreadPool]: On create_movielens_public_gold: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "connection_name": "create_movielens_public_gold"} */
+create schema if not exists "public_gold"
+[0m23:49:27.840760 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m23:49:27.840760 [debug] [ThreadPool]: On create_movielens_public_silver: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "connection_name": "create_movielens_public_silver"} */
+create schema if not exists "public_silver"
+[0m23:49:27.840760 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m23:49:27.842267 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m23:49:27.909732 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.068 seconds
+[0m23:49:27.910733 [debug] [ThreadPool]: On create_movielens_public_gold: COMMIT
+[0m23:49:27.910733 [debug] [ThreadPool]: Using postgres connection "create_movielens_public_gold"
+[0m23:49:27.910733 [debug] [ThreadPool]: On create_movielens_public_gold: COMMIT
+[0m23:49:27.912753 [debug] [ThreadPool]: SQL status: COMMIT in 0.001 seconds
+[0m23:49:27.913762 [debug] [ThreadPool]: On create_movielens_public_gold: Close
+[0m23:49:27.915760 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.073 seconds
+[0m23:49:27.916762 [debug] [ThreadPool]: On create_movielens_public_silver: COMMIT
+[0m23:49:27.916762 [debug] [ThreadPool]: Using postgres connection "create_movielens_public_silver"
+[0m23:49:27.917759 [debug] [ThreadPool]: On create_movielens_public_silver: COMMIT
+[0m23:49:27.918759 [debug] [ThreadPool]: SQL status: COMMIT in 0.001 seconds
+[0m23:49:27.918759 [debug] [ThreadPool]: On create_movielens_public_silver: Close
+[0m23:49:28.004640 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.163 seconds
+[0m23:49:28.005631 [debug] [ThreadPool]: On create_movielens_public_reporting: COMMIT
+[0m23:49:28.005631 [debug] [ThreadPool]: Using postgres connection "create_movielens_public_reporting"
+[0m23:49:28.005631 [debug] [ThreadPool]: On create_movielens_public_reporting: COMMIT
+[0m23:49:28.007722 [debug] [ThreadPool]: SQL status: COMMIT in 0.001 seconds
+[0m23:49:28.007722 [debug] [ThreadPool]: On create_movielens_public_reporting: Close
+[0m23:49:28.009732 [debug] [ThreadPool]: Acquiring new postgres connection 'list_movielens_public_reporting'
+[0m23:49:28.078960 [debug] [ThreadPool]: Acquiring new postgres connection 'list_movielens_public_gold'
+[0m23:49:28.084608 [debug] [ThreadPool]: Using postgres connection "list_movielens_public_gold"
+[0m23:49:28.085608 [debug] [ThreadPool]: Using postgres connection "list_movielens_public_reporting"
+[0m23:49:28.085608 [debug] [ThreadPool]: On list_movielens_public_gold: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "connection_name": "list_movielens_public_gold"} */
+select
+      'movielens' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_gold'
+    union all
+    select
+      'movielens' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_gold'
+    union all
+    select
+      'movielens' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_gold'
+    union all
+    select distinct
+     'movielens' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'public_gold'
+  
+[0m23:49:28.086632 [debug] [ThreadPool]: On list_movielens_public_reporting: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "connection_name": "list_movielens_public_reporting"} */
+select
+      'movielens' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_reporting'
+    union all
+    select
+      'movielens' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_reporting'
+    union all
+    select
+      'movielens' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_reporting'
+    union all
+    select distinct
+     'movielens' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'public_reporting'
+  
+[0m23:49:28.086632 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:49:28.086632 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:49:28.087636 [debug] [ThreadPool]: Acquiring new postgres connection 'list_movielens_public_silver'
+[0m23:49:28.089607 [debug] [ThreadPool]: Using postgres connection "list_movielens_public_silver"
+[0m23:49:28.089607 [debug] [ThreadPool]: On list_movielens_public_silver: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "connection_name": "list_movielens_public_silver"} */
+select
+      'movielens' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_silver'
+    union all
+    select
+      'movielens' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_silver'
+    union all
+    select
+      'movielens' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_silver'
+    union all
+    select distinct
+     'movielens' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'public_silver'
+  
+[0m23:49:28.089607 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:49:28.240914 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.151 seconds
+[0m23:49:28.241910 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.155 seconds
+[0m23:49:28.243224 [debug] [ThreadPool]: On list_movielens_public_silver: ROLLBACK
+[0m23:49:28.244233 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.157 seconds
+[0m23:49:28.244717 [debug] [ThreadPool]: On list_movielens_public_gold: ROLLBACK
+[0m23:49:28.246744 [debug] [ThreadPool]: On list_movielens_public_reporting: ROLLBACK
+[0m23:49:28.246744 [debug] [ThreadPool]: On list_movielens_public_silver: Close
+[0m23:49:28.246744 [debug] [ThreadPool]: On list_movielens_public_gold: Close
+[0m23:49:28.247724 [debug] [ThreadPool]: On list_movielens_public_reporting: Close
+[0m23:49:28.253763 [debug] [MainThread]: Using postgres connection "master"
+[0m23:49:28.254763 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m23:49:28.254763 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:49:28.324755 [debug] [MainThread]: SQL status: SELECT 0 in 0.070 seconds
+[0m23:49:28.326755 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4CD5CA10>]}
+[0m23:49:28.326755 [debug] [MainThread]: On master: ROLLBACK
+[0m23:49:28.328165 [debug] [MainThread]: On master: COMMIT
+[0m23:49:28.328165 [debug] [MainThread]: Using postgres connection "master"
+[0m23:49:28.328165 [debug] [MainThread]: On master: COMMIT
+[0m23:49:28.329172 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m23:49:28.329172 [debug] [MainThread]: On master: Close
+[0m23:49:28.355206 [debug] [Thread-1 (]: Began running node model.movielens_dbt.dim_time
+[0m23:49:28.356206 [debug] [Thread-2 (]: Began running node model.movielens_dbt.stg_age_group
+[0m23:49:28.357211 [debug] [Thread-3 (]: Began running node model.movielens_dbt.stg_genres
+[0m23:49:28.358203 [debug] [Thread-4 (]: Began running node model.movielens_dbt.stg_genres_movies
+[0m23:49:28.356206 [info ] [Thread-1 (]: 1 of 29 START sql table model public_gold.dim_time ............................. [RUN]
+[0m23:49:28.357211 [info ] [Thread-2 (]: 2 of 29 START sql view model public_silver.stg_age_group ....................... [RUN]
+[0m23:49:28.360202 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.movielens_dbt.dim_time'
+[0m23:49:28.358203 [info ] [Thread-3 (]: 3 of 29 START sql view model public_silver.stg_genres .......................... [RUN]
+[0m23:49:28.360202 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.movielens_dbt.stg_age_group'
+[0m23:49:28.359204 [info ] [Thread-4 (]: 4 of 29 START sql view model public_silver.stg_genres_movies ................... [RUN]
+[0m23:49:28.361202 [debug] [Thread-1 (]: Began compiling node model.movielens_dbt.dim_time
+[0m23:49:28.361202 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.movielens_dbt.stg_genres'
+[0m23:49:28.362202 [debug] [Thread-2 (]: Began compiling node model.movielens_dbt.stg_age_group
+[0m23:49:28.362707 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.movielens_dbt.stg_genres_movies'
+[0m23:49:28.366718 [debug] [Thread-1 (]: Writing injected SQL for node "model.movielens_dbt.dim_time"
+[0m23:49:28.367720 [debug] [Thread-3 (]: Began compiling node model.movielens_dbt.stg_genres
+[0m23:49:28.369744 [debug] [Thread-2 (]: Writing injected SQL for node "model.movielens_dbt.stg_age_group"
+[0m23:49:28.369744 [debug] [Thread-4 (]: Began compiling node model.movielens_dbt.stg_genres_movies
+[0m23:49:28.370720 [debug] [Thread-3 (]: Writing injected SQL for node "model.movielens_dbt.stg_genres"
+[0m23:49:28.373749 [debug] [Thread-4 (]: Writing injected SQL for node "model.movielens_dbt.stg_genres_movies"
+[0m23:49:28.377756 [debug] [Thread-1 (]: Began executing node model.movielens_dbt.dim_time
+[0m23:49:28.418350 [debug] [Thread-1 (]: Writing runtime sql for node "model.movielens_dbt.dim_time"
+[0m23:49:28.418350 [debug] [Thread-3 (]: Began executing node model.movielens_dbt.stg_genres
+[0m23:49:28.434510 [debug] [Thread-3 (]: Writing runtime sql for node "model.movielens_dbt.stg_genres"
+[0m23:49:28.435136 [debug] [Thread-2 (]: Began executing node model.movielens_dbt.stg_age_group
+[0m23:49:28.438142 [debug] [Thread-2 (]: Writing runtime sql for node "model.movielens_dbt.stg_age_group"
+[0m23:49:28.438142 [debug] [Thread-4 (]: Began executing node model.movielens_dbt.stg_genres_movies
+[0m23:49:28.441143 [debug] [Thread-4 (]: Writing runtime sql for node "model.movielens_dbt.stg_genres_movies"
+[0m23:49:28.444936 [debug] [Thread-1 (]: Using postgres connection "model.movielens_dbt.dim_time"
+[0m23:49:28.444936 [debug] [Thread-1 (]: On model.movielens_dbt.dim_time: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.dim_time"} */
+
+  
+    
+
+  create  table "movielens"."public_gold"."dim_time__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    (sec / 3600) * 10000 + ((sec / 60) % 60) * 100 + (sec % 60)  AS time_key,
+    MAKE_TIME(sec / 3600, (sec / 60) % 60, sec % 60)             AS full_time,
+    sec / 3600                                                   AS hour,
+    (sec / 60) % 60                                              AS minute,
+    sec % 60                                                     AS second,
+    CASE
+        WHEN sec / 3600 BETWEEN 5  AND 11 THEN 'morning'
+        WHEN sec / 3600 BETWEEN 12 AND 17 THEN 'afternoon'
+        WHEN sec / 3600 BETWEEN 18 AND 21 THEN 'evening'
+        ELSE 'night'
+    END                                                          AS time_of_day
+FROM GENERATE_SERIES(0, 86399) AS gs(sec)
+  );
+  
+[0m23:49:28.445927 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m23:49:28.446927 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.stg_genres_movies"
+[0m23:49:28.446927 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.stg_genres"
+[0m23:49:28.447931 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.stg_age_group"
+[0m23:49:28.447931 [debug] [Thread-4 (]: On model.movielens_dbt.stg_genres_movies: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_genres_movies"} */
+
+  create view "movielens"."public_silver"."stg_genres_movies__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(id)::INT        AS genre_movie_id,
+    TRIM(movie_id)::INT  AS movie_id,
+    TRIM(genre_id)::INT  AS genre_id
+FROM "movielens"."bronze"."genres_movies"
+  );
+[0m23:49:28.447931 [debug] [Thread-3 (]: On model.movielens_dbt.stg_genres: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_genres"} */
+
+  create view "movielens"."public_silver"."stg_genres__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(id)::INT  AS genre_id,
+    TRIM(name)     AS genre_name
+FROM "movielens"."bronze"."genres"
+  );
+[0m23:49:28.447931 [debug] [Thread-2 (]: On model.movielens_dbt.stg_age_group: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_age_group"} */
+
+  create view "movielens"."public_silver"."stg_age_group__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(id)::INT  AS age_group_id,
+    TRIM(name)     AS age_group_name
+FROM "movielens"."bronze"."age_group"
+  );
+[0m23:49:28.449443 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m23:49:28.449443 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m23:49:28.450449 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m23:49:28.547432 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.098 seconds
+[0m23:49:28.551943 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.stg_genres"
+[0m23:49:28.553425 [debug] [Thread-3 (]: On model.movielens_dbt.stg_genres: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_genres"} */
+alter table "movielens"."public_silver"."stg_genres__dbt_tmp" rename to "stg_genres"
+[0m23:49:28.554434 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m23:49:28.576548 [debug] [Thread-3 (]: On model.movielens_dbt.stg_genres: COMMIT
+[0m23:49:28.577549 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.stg_genres"
+[0m23:49:28.578548 [debug] [Thread-3 (]: On model.movielens_dbt.stg_genres: COMMIT
+[0m23:49:28.588137 [debug] [Thread-3 (]: SQL status: COMMIT in 0.009 seconds
+[0m23:49:28.596652 [debug] [Thread-3 (]: Applying DROP to: "movielens"."public_silver"."stg_genres__dbt_backup"
+[0m23:49:28.605697 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.stg_genres"
+[0m23:49:28.606697 [debug] [Thread-3 (]: On model.movielens_dbt.stg_genres: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_genres"} */
+drop view if exists "movielens"."public_silver"."stg_genres__dbt_backup" cascade
+[0m23:49:28.608696 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m23:49:28.612731 [debug] [Thread-3 (]: On model.movielens_dbt.stg_genres: Close
+[0m23:49:28.615740 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4CAEB380>]}
+[0m23:49:28.616736 [info ] [Thread-3 (]: 3 of 29 OK created sql view model public_silver.stg_genres ..................... [[32mCREATE VIEW[0m in 0.25s]
+[0m23:49:28.617736 [debug] [Thread-3 (]: Finished running node model.movielens_dbt.stg_genres
+[0m23:49:28.618743 [debug] [Thread-3 (]: Began running node model.movielens_dbt.stg_movies
+[0m23:49:28.618743 [info ] [Thread-3 (]: 5 of 29 START sql view model public_silver.stg_movies .......................... [RUN]
+[0m23:49:28.619737 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.movielens_dbt.stg_genres, now model.movielens_dbt.stg_movies)
+[0m23:49:28.619737 [debug] [Thread-3 (]: Began compiling node model.movielens_dbt.stg_movies
+[0m23:49:28.622748 [debug] [Thread-3 (]: Writing injected SQL for node "model.movielens_dbt.stg_movies"
+[0m23:49:28.624765 [debug] [Thread-3 (]: Began executing node model.movielens_dbt.stg_movies
+[0m23:49:28.629765 [debug] [Thread-3 (]: Writing runtime sql for node "model.movielens_dbt.stg_movies"
+[0m23:49:28.632271 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.stg_movies"
+[0m23:49:28.632777 [debug] [Thread-3 (]: On model.movielens_dbt.stg_movies: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_movies"} */
+
+  create view "movielens"."public_silver"."stg_movies__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(id)::INT            AS movie_id,
+    TRIM(title)              AS title,
+    TRIM(release_year)::INT  AS release_year
+FROM "movielens"."bronze"."movies"
+  );
+[0m23:49:28.632777 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m23:49:28.640789 [debug] [Thread-1 (]: SQL status: SELECT 86400 in 0.195 seconds
+[0m23:49:28.650513 [debug] [Thread-1 (]: Using postgres connection "model.movielens_dbt.dim_time"
+[0m23:49:28.650513 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.201 seconds
+[0m23:49:28.652599 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 0.203 seconds
+[0m23:49:28.652599 [debug] [Thread-1 (]: On model.movielens_dbt.dim_time: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.dim_time"} */
+alter table "movielens"."public_gold"."dim_time__dbt_tmp" rename to "dim_time"
+[0m23:49:28.655609 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.stg_age_group"
+[0m23:49:28.657609 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.stg_genres_movies"
+[0m23:49:28.657609 [debug] [Thread-2 (]: On model.movielens_dbt.stg_age_group: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_age_group"} */
+alter table "movielens"."public_silver"."stg_age_group__dbt_tmp" rename to "stg_age_group"
+[0m23:49:28.658610 [debug] [Thread-4 (]: On model.movielens_dbt.stg_genres_movies: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_genres_movies"} */
+alter table "movielens"."public_silver"."stg_genres_movies__dbt_tmp" rename to "stg_genres_movies"
+[0m23:49:28.658610 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m23:49:28.659610 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m23:49:28.660609 [debug] [Thread-1 (]: On model.movielens_dbt.dim_time: COMMIT
+[0m23:49:28.660609 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m23:49:28.662640 [debug] [Thread-4 (]: On model.movielens_dbt.stg_genres_movies: COMMIT
+[0m23:49:28.663646 [debug] [Thread-1 (]: Using postgres connection "model.movielens_dbt.dim_time"
+[0m23:49:28.665017 [debug] [Thread-2 (]: On model.movielens_dbt.stg_age_group: COMMIT
+[0m23:49:28.665017 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.stg_genres_movies"
+[0m23:49:28.666015 [debug] [Thread-1 (]: On model.movielens_dbt.dim_time: COMMIT
+[0m23:49:28.666015 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.stg_age_group"
+[0m23:49:28.667014 [debug] [Thread-4 (]: On model.movielens_dbt.stg_genres_movies: COMMIT
+[0m23:49:28.667014 [debug] [Thread-2 (]: On model.movielens_dbt.stg_age_group: COMMIT
+[0m23:49:28.714359 [debug] [Thread-1 (]: SQL status: COMMIT in 0.047 seconds
+[0m23:49:28.715365 [debug] [Thread-1 (]: Applying DROP to: "movielens"."public_gold"."dim_time__dbt_backup"
+[0m23:49:28.716370 [debug] [Thread-2 (]: SQL status: COMMIT in 0.049 seconds
+[0m23:49:28.719434 [debug] [Thread-1 (]: Using postgres connection "model.movielens_dbt.dim_time"
+[0m23:49:28.719434 [debug] [Thread-4 (]: SQL status: COMMIT in 0.052 seconds
+[0m23:49:28.719434 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.087 seconds
+[0m23:49:28.720371 [debug] [Thread-2 (]: Applying DROP to: "movielens"."public_silver"."stg_age_group__dbt_backup"
+[0m23:49:28.721876 [debug] [Thread-1 (]: On model.movielens_dbt.dim_time: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.dim_time"} */
+drop table if exists "movielens"."public_gold"."dim_time__dbt_backup" cascade
+[0m23:49:28.722905 [debug] [Thread-4 (]: Applying DROP to: "movielens"."public_silver"."stg_genres_movies__dbt_backup"
+[0m23:49:28.725032 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.stg_movies"
+[0m23:49:28.725032 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.stg_age_group"
+[0m23:49:28.726028 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.stg_genres_movies"
+[0m23:49:28.727028 [debug] [Thread-3 (]: On model.movielens_dbt.stg_movies: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_movies"} */
+alter table "movielens"."public_silver"."stg_movies__dbt_tmp" rename to "stg_movies"
+[0m23:49:28.727028 [debug] [Thread-2 (]: On model.movielens_dbt.stg_age_group: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_age_group"} */
+drop view if exists "movielens"."public_silver"."stg_age_group__dbt_backup" cascade
+[0m23:49:28.727028 [debug] [Thread-4 (]: On model.movielens_dbt.stg_genres_movies: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_genres_movies"} */
+drop view if exists "movielens"."public_silver"."stg_genres_movies__dbt_backup" cascade
+[0m23:49:28.728027 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.002 seconds
+[0m23:49:28.728027 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m23:49:28.729033 [debug] [Thread-1 (]: On model.movielens_dbt.dim_time: Close
+[0m23:49:28.730032 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m23:49:28.732534 [debug] [Thread-3 (]: On model.movielens_dbt.stg_movies: COMMIT
+[0m23:49:28.732534 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.005 seconds
+[0m23:49:28.734082 [debug] [Thread-4 (]: On model.movielens_dbt.stg_genres_movies: Close
+[0m23:49:28.734082 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.stg_movies"
+[0m23:49:28.736374 [debug] [Thread-2 (]: On model.movielens_dbt.stg_age_group: Close
+[0m23:49:28.736374 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4D09BB30>]}
+[0m23:49:28.737376 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4C9D4080>]}
+[0m23:49:28.737376 [debug] [Thread-3 (]: On model.movielens_dbt.stg_movies: COMMIT
+[0m23:49:28.739372 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4CA28EC0>]}
+[0m23:49:28.738372 [info ] [Thread-1 (]: 1 of 29 OK created sql table model public_gold.dim_time ........................ [[32mSELECT 86400[0m in 0.38s]
+[0m23:49:28.740372 [info ] [Thread-4 (]: 4 of 29 OK created sql view model public_silver.stg_genres_movies .............. [[32mCREATE VIEW[0m in 0.38s]
+[0m23:49:28.741879 [debug] [Thread-1 (]: Finished running node model.movielens_dbt.dim_time
+[0m23:49:28.741879 [debug] [Thread-4 (]: Finished running node model.movielens_dbt.stg_genres_movies
+[0m23:49:28.742889 [debug] [Thread-3 (]: SQL status: COMMIT in 0.002 seconds
+[0m23:49:28.740372 [info ] [Thread-2 (]: 2 of 29 OK created sql view model public_silver.stg_age_group .................. [[32mCREATE VIEW[0m in 0.38s]
+[0m23:49:28.742889 [debug] [Thread-1 (]: Began running node model.movielens_dbt.stg_occupations
+[0m23:49:28.744051 [debug] [Thread-4 (]: Began running node model.movielens_dbt.stg_ratings
+[0m23:49:28.745048 [debug] [Thread-3 (]: Applying DROP to: "movielens"."public_silver"."stg_movies__dbt_backup"
+[0m23:49:28.747049 [debug] [Thread-2 (]: Finished running node model.movielens_dbt.stg_age_group
+[0m23:49:28.748045 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.stg_movies"
+[0m23:49:28.747049 [info ] [Thread-1 (]: 6 of 29 START sql view model public_silver.stg_occupations ..................... [RUN]
+[0m23:49:28.749552 [debug] [Thread-2 (]: Began running node model.movielens_dbt.stg_users
+[0m23:49:28.749552 [debug] [Thread-3 (]: On model.movielens_dbt.stg_movies: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_movies"} */
+drop view if exists "movielens"."public_silver"."stg_movies__dbt_backup" cascade
+[0m23:49:28.748045 [info ] [Thread-4 (]: 7 of 29 START sql view model public_silver.stg_ratings ......................... [RUN]
+[0m23:49:28.750559 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.movielens_dbt.dim_time, now model.movielens_dbt.stg_occupations)
+[0m23:49:28.750559 [info ] [Thread-2 (]: 8 of 29 START sql view model public_silver.stg_users ........................... [RUN]
+[0m23:49:28.750559 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.movielens_dbt.stg_genres_movies, now model.movielens_dbt.stg_ratings)
+[0m23:49:28.752098 [debug] [Thread-1 (]: Began compiling node model.movielens_dbt.stg_occupations
+[0m23:49:28.752614 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.movielens_dbt.stg_age_group, now model.movielens_dbt.stg_users)
+[0m23:49:28.752614 [debug] [Thread-4 (]: Began compiling node model.movielens_dbt.stg_ratings
+[0m23:49:28.753622 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m23:49:28.755090 [debug] [Thread-1 (]: Writing injected SQL for node "model.movielens_dbt.stg_occupations"
+[0m23:49:28.756093 [debug] [Thread-2 (]: Began compiling node model.movielens_dbt.stg_users
+[0m23:49:28.758090 [debug] [Thread-4 (]: Writing injected SQL for node "model.movielens_dbt.stg_ratings"
+[0m23:49:28.760090 [debug] [Thread-3 (]: On model.movielens_dbt.stg_movies: Close
+[0m23:49:28.761103 [debug] [Thread-2 (]: Writing injected SQL for node "model.movielens_dbt.stg_users"
+[0m23:49:28.762617 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4D0D45F0>]}
+[0m23:49:28.764627 [info ] [Thread-3 (]: 5 of 29 OK created sql view model public_silver.stg_movies ..................... [[32mCREATE VIEW[0m in 0.14s]
+[0m23:49:28.765632 [debug] [Thread-3 (]: Finished running node model.movielens_dbt.stg_movies
+[0m23:49:28.766623 [debug] [Thread-3 (]: Began running node test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57
+[0m23:49:28.766623 [debug] [Thread-2 (]: Began executing node model.movielens_dbt.stg_users
+[0m23:49:28.767624 [debug] [Thread-1 (]: Began executing node model.movielens_dbt.stg_occupations
+[0m23:49:28.770629 [debug] [Thread-2 (]: Writing runtime sql for node "model.movielens_dbt.stg_users"
+[0m23:49:28.767624 [info ] [Thread-3 (]: 9 of 29 START test not_null_stg_genres_genre_id ................................ [RUN]
+[0m23:49:28.775877 [debug] [Thread-1 (]: Writing runtime sql for node "model.movielens_dbt.stg_occupations"
+[0m23:49:28.776884 [debug] [Thread-4 (]: Began executing node model.movielens_dbt.stg_ratings
+[0m23:49:28.776884 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.movielens_dbt.stg_movies, now test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57)
+[0m23:49:28.780876 [debug] [Thread-4 (]: Writing runtime sql for node "model.movielens_dbt.stg_ratings"
+[0m23:49:28.781876 [debug] [Thread-3 (]: Began compiling node test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57
+[0m23:49:28.795915 [debug] [Thread-3 (]: Writing injected SQL for node "test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57"
+[0m23:49:28.796915 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.stg_users"
+[0m23:49:28.797919 [debug] [Thread-2 (]: On model.movielens_dbt.stg_users: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_users"} */
+
+  create view "movielens"."public_silver"."stg_users__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(id)::INT            AS user_id,
+    TRIM(age)::INT           AS age,
+    UPPER(TRIM(gender))      AS gender,
+    TRIM(occupation_id)::INT AS occupation_id,
+    TRIM(zip_code)           AS zip_code
+FROM "movielens"."bronze"."users"
+  );
+[0m23:49:28.797919 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m23:49:28.798915 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.stg_ratings"
+[0m23:49:28.798915 [debug] [Thread-1 (]: Using postgres connection "model.movielens_dbt.stg_occupations"
+[0m23:49:28.799916 [debug] [Thread-4 (]: On model.movielens_dbt.stg_ratings: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_ratings"} */
+
+  create view "movielens"."public_silver"."stg_ratings__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(id)::INT            AS rating_id,
+    TRIM(user_id)::INT       AS user_id,
+    TRIM(movie_id)::INT      AS movie_id,
+    TRIM(rating)::SMALLINT   AS rating,
+    TRIM(rated_at)::TIMESTAMP AS rated_at
+FROM "movielens"."bronze"."ratings"
+  );
+[0m23:49:28.800917 [debug] [Thread-1 (]: On model.movielens_dbt.stg_occupations: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_occupations"} */
+
+  create view "movielens"."public_silver"."stg_occupations__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(id)::INT  AS occupation_id,
+    TRIM(name)     AS occupation_name
+FROM "movielens"."bronze"."occupations"
+  );
+[0m23:49:28.800917 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m23:49:28.801916 [debug] [Thread-3 (]: Began executing node test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57
+[0m23:49:28.801916 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m23:49:28.826710 [debug] [Thread-3 (]: Writing runtime sql for node "test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57"
+[0m23:49:28.828709 [debug] [Thread-3 (]: Using postgres connection "test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57"
+[0m23:49:28.828709 [debug] [Thread-3 (]: On test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select genre_id
+from "movielens"."public_silver"."stg_genres"
+where genre_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:28.829714 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m23:49:28.878268 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.080 seconds
+[0m23:49:28.880266 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.stg_users"
+[0m23:49:28.880266 [debug] [Thread-2 (]: On model.movielens_dbt.stg_users: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_users"} */
+alter table "movielens"."public_silver"."stg_users__dbt_tmp" rename to "stg_users"
+[0m23:49:28.880266 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 0.080 seconds
+[0m23:49:28.885281 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.stg_ratings"
+[0m23:49:28.885281 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.004 seconds
+[0m23:49:28.886282 [debug] [Thread-4 (]: On model.movielens_dbt.stg_ratings: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_ratings"} */
+alter table "movielens"."public_silver"."stg_ratings__dbt_tmp" rename to "stg_ratings"
+[0m23:49:28.888286 [debug] [Thread-2 (]: On model.movielens_dbt.stg_users: COMMIT
+[0m23:49:28.889282 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.stg_users"
+[0m23:49:28.889282 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m23:49:28.890285 [debug] [Thread-2 (]: On model.movielens_dbt.stg_users: COMMIT
+[0m23:49:28.891793 [debug] [Thread-4 (]: On model.movielens_dbt.stg_ratings: COMMIT
+[0m23:49:28.892800 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.091 seconds
+[0m23:49:28.893852 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.stg_ratings"
+[0m23:49:28.895850 [debug] [Thread-1 (]: Using postgres connection "model.movielens_dbt.stg_occupations"
+[0m23:49:28.896849 [debug] [Thread-4 (]: On model.movielens_dbt.stg_ratings: COMMIT
+[0m23:49:28.896849 [debug] [Thread-2 (]: SQL status: COMMIT in 0.004 seconds
+[0m23:49:28.896849 [debug] [Thread-1 (]: On model.movielens_dbt.stg_occupations: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_occupations"} */
+alter table "movielens"."public_silver"."stg_occupations__dbt_tmp" rename to "stg_occupations"
+[0m23:49:28.898850 [debug] [Thread-2 (]: Applying DROP to: "movielens"."public_silver"."stg_users__dbt_backup"
+[0m23:49:28.899848 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.070 seconds
+[0m23:49:28.899848 [debug] [Thread-4 (]: SQL status: COMMIT in 0.002 seconds
+[0m23:49:28.899848 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m23:49:28.900846 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.stg_users"
+[0m23:49:28.904221 [debug] [Thread-3 (]: On test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57: ROLLBACK
+[0m23:49:28.906249 [debug] [Thread-4 (]: Applying DROP to: "movielens"."public_silver"."stg_ratings__dbt_backup"
+[0m23:49:28.907246 [debug] [Thread-1 (]: On model.movielens_dbt.stg_occupations: COMMIT
+[0m23:49:28.908248 [debug] [Thread-2 (]: On model.movielens_dbt.stg_users: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_users"} */
+drop view if exists "movielens"."public_silver"."stg_users__dbt_backup" cascade
+[0m23:49:28.909229 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.stg_ratings"
+[0m23:49:28.909229 [debug] [Thread-3 (]: On test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57: Close
+[0m23:49:28.909229 [debug] [Thread-1 (]: Using postgres connection "model.movielens_dbt.stg_occupations"
+[0m23:49:28.910249 [debug] [Thread-4 (]: On model.movielens_dbt.stg_ratings: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_ratings"} */
+drop view if exists "movielens"."public_silver"."stg_ratings__dbt_backup" cascade
+[0m23:49:28.910249 [debug] [Thread-1 (]: On model.movielens_dbt.stg_occupations: COMMIT
+[0m23:49:28.910249 [info ] [Thread-3 (]: 9 of 29 PASS not_null_stg_genres_genre_id ...................................... [[32mPASS[0m in 0.13s]
+[0m23:49:28.912771 [debug] [Thread-3 (]: Finished running node test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57
+[0m23:49:28.913278 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.003 seconds
+[0m23:49:28.913278 [debug] [Thread-3 (]: Began running node test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9
+[0m23:49:28.914285 [debug] [Thread-1 (]: SQL status: COMMIT in 0.002 seconds
+[0m23:49:28.914285 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.003 seconds
+[0m23:49:28.916310 [debug] [Thread-2 (]: On model.movielens_dbt.stg_users: Close
+[0m23:49:28.918286 [debug] [Thread-1 (]: Applying DROP to: "movielens"."public_silver"."stg_occupations__dbt_backup"
+[0m23:49:28.916310 [info ] [Thread-3 (]: 10 of 29 START test unique_stg_genres_genre_id ................................. [RUN]
+[0m23:49:28.920289 [debug] [Thread-4 (]: On model.movielens_dbt.stg_ratings: Close
+[0m23:49:28.920289 [debug] [Thread-1 (]: Using postgres connection "model.movielens_dbt.stg_occupations"
+[0m23:49:28.920289 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4C8358B0>]}
+[0m23:49:28.921797 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.not_null_stg_genres_genre_id.ea61891c57, now test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9)
+[0m23:49:28.921797 [debug] [Thread-1 (]: On model.movielens_dbt.stg_occupations: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.stg_occupations"} */
+drop view if exists "movielens"."public_silver"."stg_occupations__dbt_backup" cascade
+[0m23:49:28.922803 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4C98C200>]}
+[0m23:49:28.924753 [debug] [Thread-3 (]: Began compiling node test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9
+[0m23:49:28.923966 [info ] [Thread-2 (]: 8 of 29 OK created sql view model public_silver.stg_users ...................... [[32mCREATE VIEW[0m in 0.17s]
+[0m23:49:28.925761 [info ] [Thread-4 (]: 7 of 29 OK created sql view model public_silver.stg_ratings .................... [[32mCREATE VIEW[0m in 0.17s]
+[0m23:49:28.936792 [debug] [Thread-3 (]: Writing injected SQL for node "test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9"
+[0m23:49:28.937792 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.012 seconds
+[0m23:49:28.937792 [debug] [Thread-2 (]: Finished running node model.movielens_dbt.stg_users
+[0m23:49:28.938792 [debug] [Thread-4 (]: Finished running node model.movielens_dbt.stg_ratings
+[0m23:49:28.939819 [debug] [Thread-1 (]: On model.movielens_dbt.stg_occupations: Close
+[0m23:49:28.940790 [debug] [Thread-2 (]: Began running node test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7
+[0m23:49:28.940790 [debug] [Thread-4 (]: Began running node test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6
+[0m23:49:28.941789 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4C5D73B0>]}
+[0m23:49:28.942825 [debug] [Thread-3 (]: Began executing node test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9
+[0m23:49:28.941789 [info ] [Thread-2 (]: 11 of 29 START test not_null_stg_genres_movies_genre_movie_id .................. [RUN]
+[0m23:49:28.942825 [info ] [Thread-4 (]: 12 of 29 START test unique_stg_genres_movies_genre_movie_id .................... [RUN]
+[0m23:49:28.945842 [debug] [Thread-3 (]: Writing runtime sql for node "test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9"
+[0m23:49:28.946837 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.movielens_dbt.stg_users, now test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7)
+[0m23:49:28.944330 [info ] [Thread-1 (]: 6 of 29 OK created sql view model public_silver.stg_occupations ................ [[32mCREATE VIEW[0m in 0.19s]
+[0m23:49:28.946837 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.movielens_dbt.stg_ratings, now test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6)
+[0m23:49:28.947844 [debug] [Thread-2 (]: Began compiling node test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7
+[0m23:49:28.948842 [debug] [Thread-1 (]: Finished running node model.movielens_dbt.stg_occupations
+[0m23:49:28.948842 [debug] [Thread-4 (]: Began compiling node test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6
+[0m23:49:28.957521 [debug] [Thread-2 (]: Writing injected SQL for node "test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7"
+[0m23:49:28.958515 [debug] [Thread-1 (]: Began running node test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8
+[0m23:49:28.964930 [debug] [Thread-3 (]: Using postgres connection "test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9"
+[0m23:49:28.967935 [debug] [Thread-4 (]: Writing injected SQL for node "test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6"
+[0m23:49:28.967935 [info ] [Thread-1 (]: 13 of 29 START test not_null_stg_age_group_age_group_id ........................ [RUN]
+[0m23:49:28.968937 [debug] [Thread-3 (]: On test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    genre_id as unique_field,
+    count(*) as n_records
+
+from "movielens"."public_silver"."stg_genres"
+where genre_id is not null
+group by genre_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:28.969933 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.movielens_dbt.stg_occupations, now test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8)
+[0m23:49:28.970932 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m23:49:28.970932 [debug] [Thread-1 (]: Began compiling node test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8
+[0m23:49:28.971933 [debug] [Thread-2 (]: Began executing node test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7
+[0m23:49:28.971933 [debug] [Thread-4 (]: Began executing node test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6
+[0m23:49:28.979065 [debug] [Thread-1 (]: Writing injected SQL for node "test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8"
+[0m23:49:28.982065 [debug] [Thread-2 (]: Writing runtime sql for node "test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7"
+[0m23:49:28.984586 [debug] [Thread-4 (]: Writing runtime sql for node "test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6"
+[0m23:49:28.986587 [debug] [Thread-1 (]: Began executing node test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8
+[0m23:49:28.988585 [debug] [Thread-1 (]: Writing runtime sql for node "test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8"
+[0m23:49:28.990587 [debug] [Thread-2 (]: Using postgres connection "test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7"
+[0m23:49:28.990587 [debug] [Thread-4 (]: Using postgres connection "test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6"
+[0m23:49:28.990587 [debug] [Thread-2 (]: On test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select genre_movie_id
+from "movielens"."public_silver"."stg_genres_movies"
+where genre_movie_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:28.992612 [debug] [Thread-4 (]: On test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    genre_movie_id as unique_field,
+    count(*) as n_records
+
+from "movielens"."public_silver"."stg_genres_movies"
+where genre_movie_id is not null
+group by genre_movie_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:28.992612 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m23:49:28.993623 [debug] [Thread-1 (]: Using postgres connection "test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8"
+[0m23:49:28.993623 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m23:49:28.993623 [debug] [Thread-1 (]: On test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select age_group_id
+from "movielens"."public_silver"."stg_age_group"
+where age_group_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:28.994622 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m23:49:29.066617 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.074 seconds
+[0m23:49:29.068618 [debug] [Thread-2 (]: On test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7: ROLLBACK
+[0m23:49:29.069616 [debug] [Thread-2 (]: On test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7: Close
+[0m23:49:29.069616 [info ] [Thread-2 (]: 11 of 29 PASS not_null_stg_genres_movies_genre_movie_id ........................ [[32mPASS[0m in 0.12s]
+[0m23:49:29.070616 [debug] [Thread-2 (]: Finished running node test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7
+[0m23:49:29.071620 [debug] [Thread-2 (]: Began running node test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147
+[0m23:49:29.072130 [info ] [Thread-2 (]: 14 of 29 START test unique_stg_age_group_age_group_id .......................... [RUN]
+[0m23:49:29.072635 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.not_null_stg_genres_movies_genre_movie_id.d7d5fef9c7, now test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147)
+[0m23:49:29.073645 [debug] [Thread-2 (]: Began compiling node test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147
+[0m23:49:29.082185 [debug] [Thread-2 (]: Writing injected SQL for node "test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147"
+[0m23:49:29.082705 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.089 seconds
+[0m23:49:29.084734 [debug] [Thread-4 (]: On test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6: ROLLBACK
+[0m23:49:29.084734 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.091 seconds
+[0m23:49:29.085714 [debug] [Thread-4 (]: On test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6: Close
+[0m23:49:29.086733 [debug] [Thread-1 (]: On test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8: ROLLBACK
+[0m23:49:29.087713 [debug] [Thread-2 (]: Began executing node test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147
+[0m23:49:29.087713 [info ] [Thread-4 (]: 12 of 29 PASS unique_stg_genres_movies_genre_movie_id .......................... [[32mPASS[0m in 0.14s]
+[0m23:49:29.088716 [debug] [Thread-1 (]: On test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8: Close
+[0m23:49:29.091712 [debug] [Thread-2 (]: Writing runtime sql for node "test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147"
+[0m23:49:29.092223 [debug] [Thread-4 (]: Finished running node test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6
+[0m23:49:29.094248 [debug] [Thread-4 (]: Began running node test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e
+[0m23:49:29.093740 [info ] [Thread-1 (]: 13 of 29 PASS not_null_stg_age_group_age_group_id .............................. [[32mPASS[0m in 0.12s]
+[0m23:49:29.095736 [debug] [Thread-1 (]: Finished running node test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8
+[0m23:49:29.094738 [info ] [Thread-4 (]: 15 of 29 START test not_null_stg_movies_movie_id ............................... [RUN]
+[0m23:49:29.096735 [debug] [Thread-1 (]: Began running node test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78
+[0m23:49:29.096735 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.unique_stg_genres_movies_genre_movie_id.fd0dbbd8b6, now test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e)
+[0m23:49:29.097737 [debug] [Thread-2 (]: Using postgres connection "test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147"
+[0m23:49:29.098736 [debug] [Thread-4 (]: Began compiling node test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e
+[0m23:49:29.097737 [info ] [Thread-1 (]: 16 of 29 START test unique_stg_movies_movie_id ................................. [RUN]
+[0m23:49:29.098736 [debug] [Thread-2 (]: On test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    age_group_id as unique_field,
+    count(*) as n_records
+
+from "movielens"."public_silver"."stg_age_group"
+where age_group_id is not null
+group by age_group_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:29.109795 [debug] [Thread-4 (]: Writing injected SQL for node "test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e"
+[0m23:49:29.110797 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.not_null_stg_age_group_age_group_id.e2e9afa7d8, now test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78)
+[0m23:49:29.110797 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m23:49:29.111795 [debug] [Thread-1 (]: Began compiling node test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78
+[0m23:49:29.121803 [debug] [Thread-1 (]: Writing injected SQL for node "test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78"
+[0m23:49:29.123316 [debug] [Thread-4 (]: Began executing node test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e
+[0m23:49:29.125325 [debug] [Thread-4 (]: Writing runtime sql for node "test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e"
+[0m23:49:29.127326 [debug] [Thread-1 (]: Began executing node test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78
+[0m23:49:29.128350 [debug] [Thread-1 (]: Writing runtime sql for node "test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78"
+[0m23:49:29.129343 [debug] [Thread-4 (]: Using postgres connection "test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e"
+[0m23:49:29.130325 [debug] [Thread-4 (]: On test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select movie_id
+from "movielens"."public_silver"."stg_movies"
+where movie_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:29.130325 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m23:49:29.131833 [debug] [Thread-1 (]: Using postgres connection "test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78"
+[0m23:49:29.131833 [debug] [Thread-1 (]: On test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    movie_id as unique_field,
+    count(*) as n_records
+
+from "movielens"."public_silver"."stg_movies"
+where movie_id is not null
+group by movie_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:29.132844 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m23:49:29.144805 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.174 seconds
+[0m23:49:29.147807 [debug] [Thread-3 (]: On test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9: ROLLBACK
+[0m23:49:29.147807 [debug] [Thread-3 (]: On test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9: Close
+[0m23:49:29.149806 [info ] [Thread-3 (]: 10 of 29 PASS unique_stg_genres_genre_id ....................................... [[32mPASS[0m in 0.23s]
+[0m23:49:29.150313 [debug] [Thread-3 (]: Finished running node test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9
+[0m23:49:29.150313 [debug] [Thread-3 (]: Began running node test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77
+[0m23:49:29.151819 [info ] [Thread-3 (]: 17 of 29 START test not_null_stg_users_user_id ................................. [RUN]
+[0m23:49:29.151819 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.unique_stg_genres_genre_id.d88c19f2a9, now test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77)
+[0m23:49:29.152827 [debug] [Thread-3 (]: Began compiling node test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77
+[0m23:49:29.161846 [debug] [Thread-3 (]: Writing injected SQL for node "test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77"
+[0m23:49:29.163356 [debug] [Thread-3 (]: Began executing node test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77
+[0m23:49:29.166363 [debug] [Thread-3 (]: Writing runtime sql for node "test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77"
+[0m23:49:29.167362 [debug] [Thread-3 (]: Using postgres connection "test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77"
+[0m23:49:29.168363 [debug] [Thread-3 (]: On test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select user_id
+from "movielens"."public_silver"."stg_users"
+where user_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:29.169362 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m23:49:29.187085 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.076 seconds
+[0m23:49:29.189081 [debug] [Thread-2 (]: On test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147: ROLLBACK
+[0m23:49:29.189081 [debug] [Thread-2 (]: On test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147: Close
+[0m23:49:29.190078 [info ] [Thread-2 (]: 14 of 29 PASS unique_stg_age_group_age_group_id ................................ [[32mPASS[0m in 0.12s]
+[0m23:49:29.191586 [debug] [Thread-2 (]: Finished running node test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147
+[0m23:49:29.191586 [debug] [Thread-2 (]: Began running node test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b
+[0m23:49:29.192592 [info ] [Thread-2 (]: 18 of 29 START test unique_stg_users_user_id ................................... [RUN]
+[0m23:49:29.193097 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.unique_stg_age_group_age_group_id.b3db9bf147, now test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b)
+[0m23:49:29.194105 [debug] [Thread-2 (]: Began compiling node test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b
+[0m23:49:29.203130 [debug] [Thread-2 (]: Writing injected SQL for node "test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b"
+[0m23:49:29.204699 [debug] [Thread-2 (]: Began executing node test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b
+[0m23:49:29.207705 [debug] [Thread-2 (]: Writing runtime sql for node "test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b"
+[0m23:49:29.210706 [debug] [Thread-2 (]: Using postgres connection "test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b"
+[0m23:49:29.210706 [debug] [Thread-2 (]: On test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    user_id as unique_field,
+    count(*) as n_records
+
+from "movielens"."public_silver"."stg_users"
+where user_id is not null
+group by user_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:29.211704 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m23:49:29.214725 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.084 seconds
+[0m23:49:29.216722 [debug] [Thread-4 (]: On test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e: ROLLBACK
+[0m23:49:29.216722 [debug] [Thread-4 (]: On test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e: Close
+[0m23:49:29.217727 [info ] [Thread-4 (]: 15 of 29 PASS not_null_stg_movies_movie_id ..................................... [[32mPASS[0m in 0.12s]
+[0m23:49:29.218722 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.086 seconds
+[0m23:49:29.219725 [debug] [Thread-4 (]: Finished running node test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e
+[0m23:49:29.221721 [debug] [Thread-1 (]: On test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78: ROLLBACK
+[0m23:49:29.222227 [debug] [Thread-4 (]: Began running node test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee
+[0m23:49:29.223741 [debug] [Thread-1 (]: On test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78: Close
+[0m23:49:29.222733 [info ] [Thread-4 (]: 19 of 29 START test not_null_stg_ratings_rating_id ............................. [RUN]
+[0m23:49:29.225748 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.not_null_stg_movies_movie_id.543dfa639e, now test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee)
+[0m23:49:29.224749 [info ] [Thread-1 (]: 16 of 29 PASS unique_stg_movies_movie_id ....................................... [[32mPASS[0m in 0.11s]
+[0m23:49:29.226750 [debug] [Thread-4 (]: Began compiling node test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee
+[0m23:49:29.227749 [debug] [Thread-1 (]: Finished running node test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78
+[0m23:49:29.237764 [debug] [Thread-4 (]: Writing injected SQL for node "test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee"
+[0m23:49:29.238764 [debug] [Thread-1 (]: Began running node test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50
+[0m23:49:29.239768 [info ] [Thread-1 (]: 20 of 29 START test unique_stg_ratings_rating_id ............................... [RUN]
+[0m23:49:29.240765 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.unique_stg_movies_movie_id.51c7c15c78, now test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50)
+[0m23:49:29.240765 [debug] [Thread-1 (]: Began compiling node test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50
+[0m23:49:29.249625 [debug] [Thread-1 (]: Writing injected SQL for node "test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50"
+[0m23:49:29.251034 [debug] [Thread-4 (]: Began executing node test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee
+[0m23:49:29.253553 [debug] [Thread-4 (]: Writing runtime sql for node "test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee"
+[0m23:49:29.254548 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.085 seconds
+[0m23:49:29.255548 [debug] [Thread-3 (]: On test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77: ROLLBACK
+[0m23:49:29.256548 [debug] [Thread-1 (]: Began executing node test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50
+[0m23:49:29.258547 [debug] [Thread-1 (]: Writing runtime sql for node "test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50"
+[0m23:49:29.258547 [debug] [Thread-3 (]: On test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77: Close
+[0m23:49:29.260549 [debug] [Thread-4 (]: Using postgres connection "test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee"
+[0m23:49:29.259548 [info ] [Thread-3 (]: 17 of 29 PASS not_null_stg_users_user_id ....................................... [[32mPASS[0m in 0.11s]
+[0m23:49:29.260549 [debug] [Thread-4 (]: On test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select rating_id
+from "movielens"."public_silver"."stg_ratings"
+where rating_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:29.262055 [debug] [Thread-3 (]: Finished running node test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77
+[0m23:49:29.262573 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m23:49:29.262573 [debug] [Thread-1 (]: Using postgres connection "test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50"
+[0m23:49:29.264115 [debug] [Thread-3 (]: Began running node test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610
+[0m23:49:29.264623 [debug] [Thread-1 (]: On test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    rating_id as unique_field,
+    count(*) as n_records
+
+from "movielens"."public_silver"."stg_ratings"
+where rating_id is not null
+group by rating_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:29.264623 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m23:49:29.264623 [info ] [Thread-3 (]: 21 of 29 START test not_null_stg_occupations_occupation_id ..................... [RUN]
+[0m23:49:29.266626 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.not_null_stg_users_user_id.980dfc1b77, now test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610)
+[0m23:49:29.266626 [debug] [Thread-3 (]: Began compiling node test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610
+[0m23:49:29.276647 [debug] [Thread-3 (]: Writing injected SQL for node "test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610"
+[0m23:49:29.278643 [debug] [Thread-3 (]: Began executing node test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610
+[0m23:49:29.280644 [debug] [Thread-3 (]: Writing runtime sql for node "test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610"
+[0m23:49:29.282653 [debug] [Thread-3 (]: Using postgres connection "test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610"
+[0m23:49:29.283661 [debug] [Thread-3 (]: On test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select occupation_id
+from "movielens"."public_silver"."stg_occupations"
+where occupation_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:29.284668 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.073 seconds
+[0m23:49:29.284668 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m23:49:29.286672 [debug] [Thread-2 (]: On test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b: ROLLBACK
+[0m23:49:29.287671 [debug] [Thread-2 (]: On test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b: Close
+[0m23:49:29.288671 [info ] [Thread-2 (]: 18 of 29 PASS unique_stg_users_user_id ......................................... [[32mPASS[0m in 0.09s]
+[0m23:49:29.289667 [debug] [Thread-2 (]: Finished running node test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b
+[0m23:49:29.290667 [debug] [Thread-2 (]: Began running node test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c
+[0m23:49:29.290667 [info ] [Thread-2 (]: 22 of 29 START test unique_stg_occupations_occupation_id ....................... [RUN]
+[0m23:49:29.291666 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.unique_stg_users_user_id.c2ff477e6b, now test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c)
+[0m23:49:29.291666 [debug] [Thread-2 (]: Began compiling node test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c
+[0m23:49:29.304283 [debug] [Thread-2 (]: Writing injected SQL for node "test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c"
+[0m23:49:29.305309 [debug] [Thread-2 (]: Began executing node test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c
+[0m23:49:29.308306 [debug] [Thread-2 (]: Writing runtime sql for node "test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c"
+[0m23:49:29.310288 [debug] [Thread-2 (]: Using postgres connection "test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c"
+[0m23:49:29.311795 [debug] [Thread-2 (]: On test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    occupation_id as unique_field,
+    count(*) as n_records
+
+from "movielens"."public_silver"."stg_occupations"
+where occupation_id is not null
+group by occupation_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:49:29.313308 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m23:49:29.383532 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.070 seconds
+[0m23:49:29.384538 [debug] [Thread-2 (]: On test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c: ROLLBACK
+[0m23:49:29.385538 [debug] [Thread-2 (]: On test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c: Close
+[0m23:49:29.386540 [info ] [Thread-2 (]: 22 of 29 PASS unique_stg_occupations_occupation_id ............................. [[32mPASS[0m in 0.09s]
+[0m23:49:29.389538 [debug] [Thread-2 (]: Finished running node test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c
+[0m23:49:29.389538 [debug] [Thread-2 (]: Began running node model.movielens_dbt.dim_movie
+[0m23:49:29.390538 [info ] [Thread-2 (]: 23 of 29 START sql table model public_gold.dim_movie ........................... [RUN]
+[0m23:49:29.392044 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.unique_stg_occupations_occupation_id.b6b97b982c, now model.movielens_dbt.dim_movie)
+[0m23:49:29.392565 [debug] [Thread-2 (]: Began compiling node model.movielens_dbt.dim_movie
+[0m23:49:29.395578 [debug] [Thread-2 (]: Writing injected SQL for node "model.movielens_dbt.dim_movie"
+[0m23:49:29.397577 [debug] [Thread-2 (]: Began executing node model.movielens_dbt.dim_movie
+[0m23:49:29.402587 [debug] [Thread-2 (]: Writing runtime sql for node "model.movielens_dbt.dim_movie"
+[0m23:49:29.405600 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.dim_movie"
+[0m23:49:29.406601 [debug] [Thread-2 (]: On model.movielens_dbt.dim_movie: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.dim_movie"} */
+
+  
+    
+
+  create  table "movielens"."public_gold"."dim_movie__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    m.movie_id,
+    m.title,
+    m.release_year,
+    COALESCE(STRING_AGG(g.genre_name, ', ' ORDER BY g.genre_name), 'unknown') AS genres
+FROM "movielens"."public_silver"."stg_movies" AS m
+LEFT JOIN "movielens"."public_silver"."stg_genres_movies" AS gm ON gm.movie_id = m.movie_id
+LEFT JOIN "movielens"."public_silver"."stg_genres"        AS g  ON g.genre_id  = gm.genre_id
+GROUP BY m.movie_id, m.title, m.release_year
+  );
+  
+[0m23:49:29.406601 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m23:49:29.487382 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.203 seconds
+[0m23:49:29.490381 [debug] [Thread-3 (]: On test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610: ROLLBACK
+[0m23:49:29.490381 [debug] [Thread-3 (]: On test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610: Close
+[0m23:49:29.491886 [info ] [Thread-3 (]: 21 of 29 PASS not_null_stg_occupations_occupation_id ........................... [[32mPASS[0m in 0.23s]
+[0m23:49:29.493401 [debug] [Thread-3 (]: Finished running node test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610
+[0m23:49:29.495414 [debug] [Thread-3 (]: Began running node model.movielens_dbt.dim_user
+[0m23:49:29.495414 [info ] [Thread-3 (]: 24 of 29 START sql table model public_gold.dim_user ............................ [RUN]
+[0m23:49:29.496415 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.not_null_stg_occupations_occupation_id.31837e8610, now model.movielens_dbt.dim_user)
+[0m23:49:29.497411 [debug] [Thread-3 (]: Began compiling node model.movielens_dbt.dim_user
+[0m23:49:29.500408 [debug] [Thread-3 (]: Writing injected SQL for node "model.movielens_dbt.dim_user"
+[0m23:49:29.500408 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.238 seconds
+[0m23:49:29.501919 [debug] [Thread-4 (]: On test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee: ROLLBACK
+[0m23:49:29.502934 [debug] [Thread-4 (]: On test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee: Close
+[0m23:49:29.504160 [info ] [Thread-4 (]: 19 of 29 PASS not_null_stg_ratings_rating_id ................................... [[32mPASS[0m in 0.28s]
+[0m23:49:29.504940 [debug] [Thread-3 (]: Began executing node model.movielens_dbt.dim_user
+[0m23:49:29.505952 [debug] [Thread-4 (]: Finished running node test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee
+[0m23:49:29.510946 [debug] [Thread-3 (]: Writing runtime sql for node "model.movielens_dbt.dim_user"
+[0m23:49:29.512454 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.dim_user"
+[0m23:49:29.513465 [debug] [Thread-3 (]: On model.movielens_dbt.dim_user: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.dim_user"} */
+
+  
+    
+
+  create  table "movielens"."public_gold"."dim_user__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    u.user_id,
+    u.gender,
+    u.zip_code,
+    COALESCE(a.age_group_name, 'unknown')   AS age_group,
+    COALESCE(o.occupation_name, 'unknown')  AS occupation
+FROM "movielens"."public_silver"."stg_users" AS u
+LEFT JOIN "movielens"."public_silver"."stg_age_group"   AS a ON a.age_group_id   = u.age
+LEFT JOIN "movielens"."public_silver"."stg_occupations" AS o ON o.occupation_id  = u.occupation_id
+  );
+  
+[0m23:49:29.514477 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m23:49:29.534590 [debug] [Thread-2 (]: SQL status: SELECT 3883 in 0.127 seconds
+[0m23:49:29.536593 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.dim_movie"
+[0m23:49:29.537591 [debug] [Thread-2 (]: On model.movielens_dbt.dim_movie: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.dim_movie"} */
+alter table "movielens"."public_gold"."dim_movie__dbt_tmp" rename to "dim_movie"
+[0m23:49:29.538590 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m23:49:29.540594 [debug] [Thread-2 (]: On model.movielens_dbt.dim_movie: COMMIT
+[0m23:49:29.541594 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.dim_movie"
+[0m23:49:29.542101 [debug] [Thread-2 (]: On model.movielens_dbt.dim_movie: COMMIT
+[0m23:49:29.544033 [debug] [Thread-2 (]: SQL status: COMMIT in 0.001 seconds
+[0m23:49:29.546040 [debug] [Thread-2 (]: Applying DROP to: "movielens"."public_gold"."dim_movie__dbt_backup"
+[0m23:49:29.547042 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.dim_movie"
+[0m23:49:29.547042 [debug] [Thread-2 (]: On model.movielens_dbt.dim_movie: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.dim_movie"} */
+drop table if exists "movielens"."public_gold"."dim_movie__dbt_backup" cascade
+[0m23:49:29.549038 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.002 seconds
+[0m23:49:29.551058 [debug] [Thread-2 (]: On model.movielens_dbt.dim_movie: Close
+[0m23:49:29.551058 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4CB219D0>]}
+[0m23:49:29.552564 [info ] [Thread-2 (]: 23 of 29 OK created sql table model public_gold.dim_movie ...................... [[32mSELECT 3883[0m in 0.16s]
+[0m23:49:29.552564 [debug] [Thread-2 (]: Finished running node model.movielens_dbt.dim_movie
+[0m23:49:29.594092 [debug] [Thread-3 (]: SQL status: SELECT 6040 in 0.080 seconds
+[0m23:49:29.597091 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.dim_user"
+[0m23:49:29.597091 [debug] [Thread-3 (]: On model.movielens_dbt.dim_user: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.dim_user"} */
+alter table "movielens"."public_gold"."dim_user__dbt_tmp" rename to "dim_user"
+[0m23:49:29.598090 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m23:49:29.600090 [debug] [Thread-3 (]: On model.movielens_dbt.dim_user: COMMIT
+[0m23:49:29.600090 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.dim_user"
+[0m23:49:29.600090 [debug] [Thread-3 (]: On model.movielens_dbt.dim_user: COMMIT
+[0m23:49:29.602604 [debug] [Thread-3 (]: SQL status: COMMIT in 0.002 seconds
+[0m23:49:29.604370 [debug] [Thread-3 (]: Applying DROP to: "movielens"."public_gold"."dim_user__dbt_backup"
+[0m23:49:29.605393 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.dim_user"
+[0m23:49:29.605393 [debug] [Thread-3 (]: On model.movielens_dbt.dim_user: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.dim_user"} */
+drop table if exists "movielens"."public_gold"."dim_user__dbt_backup" cascade
+[0m23:49:29.607396 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.002 seconds
+[0m23:49:29.608374 [debug] [Thread-3 (]: On model.movielens_dbt.dim_user: Close
+[0m23:49:29.609391 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4C8F76B0>]}
+[0m23:49:29.610378 [info ] [Thread-3 (]: 24 of 29 OK created sql table model public_gold.dim_user ....................... [[32mSELECT 6040[0m in 0.11s]
+[0m23:49:29.610378 [debug] [Thread-3 (]: Finished running node model.movielens_dbt.dim_user
+[0m23:49:30.293488 [debug] [Thread-1 (]: SQL status: SELECT 1 in 1.028 seconds
+[0m23:49:30.294554 [debug] [Thread-1 (]: On test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50: ROLLBACK
+[0m23:49:30.295519 [debug] [Thread-1 (]: On test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50: Close
+[0m23:49:30.296499 [info ] [Thread-1 (]: 20 of 29 PASS unique_stg_ratings_rating_id ..................................... [[32mPASS[0m in 1.06s]
+[0m23:49:30.297488 [debug] [Thread-1 (]: Finished running node test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50
+[0m23:49:30.298502 [debug] [Thread-4 (]: Began running node model.movielens_dbt.dim_date
+[0m23:49:30.298502 [debug] [Thread-2 (]: Began running node model.movielens_dbt.fact_rating
+[0m23:49:30.299487 [info ] [Thread-4 (]: 25 of 29 START sql table model public_gold.dim_date ............................ [RUN]
+[0m23:49:30.300488 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.not_null_stg_ratings_rating_id.a2c72988ee, now model.movielens_dbt.dim_date)
+[0m23:49:30.300488 [info ] [Thread-2 (]: 26 of 29 START sql table model public_gold.fact_rating ......................... [RUN]
+[0m23:49:30.300488 [debug] [Thread-4 (]: Began compiling node model.movielens_dbt.dim_date
+[0m23:49:30.301993 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.movielens_dbt.dim_movie, now model.movielens_dbt.fact_rating)
+[0m23:49:30.303525 [debug] [Thread-4 (]: Writing injected SQL for node "model.movielens_dbt.dim_date"
+[0m23:49:30.304549 [debug] [Thread-2 (]: Began compiling node model.movielens_dbt.fact_rating
+[0m23:49:30.307525 [debug] [Thread-2 (]: Writing injected SQL for node "model.movielens_dbt.fact_rating"
+[0m23:49:30.309181 [debug] [Thread-2 (]: Began executing node model.movielens_dbt.fact_rating
+[0m23:49:30.311689 [debug] [Thread-2 (]: Writing runtime sql for node "model.movielens_dbt.fact_rating"
+[0m23:49:30.312695 [debug] [Thread-4 (]: Began executing node model.movielens_dbt.dim_date
+[0m23:49:30.316701 [debug] [Thread-4 (]: Writing runtime sql for node "model.movielens_dbt.dim_date"
+[0m23:49:30.318705 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.fact_rating"
+[0m23:49:30.318705 [debug] [Thread-2 (]: On model.movielens_dbt.fact_rating: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.fact_rating"} */
+
+  
+    
+
+  create  table "movielens"."public_gold"."fact_rating__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    r.rating_id,
+    r.user_id,
+    r.movie_id,
+    TO_CHAR(r.rated_at, 'YYYYMMDD')::INT  AS date_key,
+    TO_CHAR(r.rated_at, 'HH24MISS')::INT  AS time_key,
+    r.rating
+FROM "movielens"."public_silver"."stg_ratings" AS r
+INNER JOIN "movielens"."public_gold"."dim_user"  AS u ON u.user_id  = r.user_id
+INNER JOIN "movielens"."public_gold"."dim_movie" AS m ON m.movie_id = r.movie_id
+  );
+  
+[0m23:49:30.319700 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m23:49:30.320699 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.dim_date"
+[0m23:49:30.320699 [debug] [Thread-4 (]: On model.movielens_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.dim_date"} */
+
+  
+    
+
+  create  table "movielens"."public_gold"."dim_date__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    TO_CHAR(gs.d, 'YYYYMMDD')::INT          AS date_key,
+    gs.d::DATE                              AS full_date,
+    EXTRACT(YEAR    FROM gs.d)::INT         AS year,
+    EXTRACT(QUARTER FROM gs.d)::INT         AS quarter,
+    EXTRACT(MONTH   FROM gs.d)::INT         AS month,
+    TRIM(TO_CHAR(gs.d, 'Month'))            AS month_name,
+    EXTRACT(WEEK    FROM gs.d)::INT         AS week,
+    EXTRACT(DAY     FROM gs.d)::INT         AS day,
+    EXTRACT(ISODOW  FROM gs.d)::INT         AS day_of_week,
+    TRIM(TO_CHAR(gs.d, 'Day'))              AS day_name
+FROM GENERATE_SERIES(
+    (SELECT MIN(rated_at)::DATE FROM "movielens"."public_silver"."stg_ratings"),
+    (SELECT MAX(rated_at)::DATE FROM "movielens"."public_silver"."stg_ratings"),
+    INTERVAL '1 day'
+) AS gs(d)
+  );
+  
+[0m23:49:30.321699 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m23:49:31.400800 [debug] [Thread-4 (]: SQL status: SELECT 1039 in 1.080 seconds
+[0m23:49:31.404344 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.dim_date"
+[0m23:49:31.404344 [debug] [Thread-4 (]: On model.movielens_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.dim_date"} */
+alter table "movielens"."public_gold"."dim_date__dbt_tmp" rename to "dim_date"
+[0m23:49:31.405329 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m23:49:31.408312 [debug] [Thread-4 (]: On model.movielens_dbt.dim_date: COMMIT
+[0m23:49:31.408312 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.dim_date"
+[0m23:49:31.409313 [debug] [Thread-4 (]: On model.movielens_dbt.dim_date: COMMIT
+[0m23:49:31.410311 [debug] [Thread-4 (]: SQL status: COMMIT in 0.001 seconds
+[0m23:49:31.412405 [debug] [Thread-4 (]: Applying DROP to: "movielens"."public_gold"."dim_date__dbt_backup"
+[0m23:49:31.413413 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.dim_date"
+[0m23:49:31.413413 [debug] [Thread-4 (]: On model.movielens_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.dim_date"} */
+drop table if exists "movielens"."public_gold"."dim_date__dbt_backup" cascade
+[0m23:49:31.416413 [debug] [Thread-4 (]: SQL status: DROP TABLE in 0.002 seconds
+[0m23:49:31.418413 [debug] [Thread-4 (]: On model.movielens_dbt.dim_date: Close
+[0m23:49:31.419411 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4C6A5040>]}
+[0m23:49:31.420411 [info ] [Thread-4 (]: 25 of 29 OK created sql table model public_gold.dim_date ....................... [[32mSELECT 1039[0m in 1.12s]
+[0m23:49:31.420411 [debug] [Thread-4 (]: Finished running node model.movielens_dbt.dim_date
+[0m23:49:35.963926 [debug] [Thread-2 (]: SQL status: SELECT 1000209 in 5.645 seconds
+[0m23:49:35.965928 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.fact_rating"
+[0m23:49:35.966926 [debug] [Thread-2 (]: On model.movielens_dbt.fact_rating: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.fact_rating"} */
+alter table "movielens"."public_gold"."fact_rating__dbt_tmp" rename to "fact_rating"
+[0m23:49:35.966926 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m23:49:35.968927 [debug] [Thread-2 (]: On model.movielens_dbt.fact_rating: COMMIT
+[0m23:49:35.968927 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.fact_rating"
+[0m23:49:35.969942 [debug] [Thread-2 (]: On model.movielens_dbt.fact_rating: COMMIT
+[0m23:49:35.974972 [debug] [Thread-2 (]: SQL status: COMMIT in 0.005 seconds
+[0m23:49:35.975972 [debug] [Thread-2 (]: Applying DROP to: "movielens"."public_gold"."fact_rating__dbt_backup"
+[0m23:49:35.976971 [debug] [Thread-2 (]: Using postgres connection "model.movielens_dbt.fact_rating"
+[0m23:49:35.976971 [debug] [Thread-2 (]: On model.movielens_dbt.fact_rating: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.fact_rating"} */
+drop table if exists "movielens"."public_gold"."fact_rating__dbt_backup" cascade
+[0m23:49:35.978968 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.002 seconds
+[0m23:49:35.979968 [debug] [Thread-2 (]: On model.movielens_dbt.fact_rating: Close
+[0m23:49:35.979968 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4BEEB650>]}
+[0m23:49:35.981473 [info ] [Thread-2 (]: 26 of 29 OK created sql table model public_gold.fact_rating .................... [[32mSELECT 1000209[0m in 5.68s]
+[0m23:49:35.981992 [debug] [Thread-2 (]: Finished running node model.movielens_dbt.fact_rating
+[0m23:49:35.983382 [debug] [Thread-1 (]: Began running node model.movielens_dbt.rpt_movie_ratings
+[0m23:49:35.984003 [debug] [Thread-3 (]: Began running node model.movielens_dbt.rpt_ratings_by_age_group
+[0m23:49:35.985002 [debug] [Thread-4 (]: Began running node model.movielens_dbt.rpt_ratings_by_month
+[0m23:49:35.985002 [info ] [Thread-1 (]: 27 of 29 START sql view model public_reporting.rpt_movie_ratings ............... [RUN]
+[0m23:49:35.986001 [info ] [Thread-3 (]: 28 of 29 START sql view model public_reporting.rpt_ratings_by_age_group ........ [RUN]
+[0m23:49:35.987004 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.movielens_dbt.unique_stg_ratings_rating_id.b6b7c35d50, now model.movielens_dbt.rpt_movie_ratings)
+[0m23:49:35.988005 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.movielens_dbt.dim_user, now model.movielens_dbt.rpt_ratings_by_age_group)
+[0m23:49:35.986001 [info ] [Thread-4 (]: 29 of 29 START sql view model public_reporting.rpt_ratings_by_month ............ [RUN]
+[0m23:49:35.989001 [debug] [Thread-1 (]: Began compiling node model.movielens_dbt.rpt_movie_ratings
+[0m23:49:35.989001 [debug] [Thread-3 (]: Began compiling node model.movielens_dbt.rpt_ratings_by_age_group
+[0m23:49:35.989997 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.movielens_dbt.dim_date, now model.movielens_dbt.rpt_ratings_by_month)
+[0m23:49:35.992040 [debug] [Thread-1 (]: Writing injected SQL for node "model.movielens_dbt.rpt_movie_ratings"
+[0m23:49:35.995049 [debug] [Thread-3 (]: Writing injected SQL for node "model.movielens_dbt.rpt_ratings_by_age_group"
+[0m23:49:35.995049 [debug] [Thread-4 (]: Began compiling node model.movielens_dbt.rpt_ratings_by_month
+[0m23:49:35.997046 [debug] [Thread-4 (]: Writing injected SQL for node "model.movielens_dbt.rpt_ratings_by_month"
+[0m23:49:36.000048 [debug] [Thread-1 (]: Began executing node model.movielens_dbt.rpt_movie_ratings
+[0m23:49:36.004083 [debug] [Thread-1 (]: Writing runtime sql for node "model.movielens_dbt.rpt_movie_ratings"
+[0m23:49:36.005083 [debug] [Thread-3 (]: Began executing node model.movielens_dbt.rpt_ratings_by_age_group
+[0m23:49:36.009081 [debug] [Thread-3 (]: Writing runtime sql for node "model.movielens_dbt.rpt_ratings_by_age_group"
+[0m23:49:36.010082 [debug] [Thread-4 (]: Began executing node model.movielens_dbt.rpt_ratings_by_month
+[0m23:49:36.014135 [debug] [Thread-4 (]: Writing runtime sql for node "model.movielens_dbt.rpt_ratings_by_month"
+[0m23:49:36.015122 [debug] [Thread-1 (]: Using postgres connection "model.movielens_dbt.rpt_movie_ratings"
+[0m23:49:36.015122 [debug] [Thread-1 (]: On model.movielens_dbt.rpt_movie_ratings: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.rpt_movie_ratings"} */
+
+  create view "movielens"."public_reporting"."rpt_movie_ratings__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    m.movie_id,
+    m.title,
+    m.release_year,
+    m.genres,
+    COUNT(*)                 AS rating_count,
+    ROUND(AVG(f.rating), 2)  AS avg_rating
+FROM "movielens"."public_gold"."fact_rating" AS f
+INNER JOIN "movielens"."public_gold"."dim_movie" AS m ON m.movie_id = f.movie_id
+GROUP BY m.movie_id, m.title, m.release_year, m.genres
+HAVING COUNT(*) >= 50
+  );
+[0m23:49:36.016117 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m23:49:36.017119 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.rpt_ratings_by_age_group"
+[0m23:49:36.017119 [debug] [Thread-3 (]: On model.movielens_dbt.rpt_ratings_by_age_group: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.rpt_ratings_by_age_group"} */
+
+  create view "movielens"."public_reporting"."rpt_ratings_by_age_group__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    u.age_group,
+    COUNT(*)                    AS rating_count,
+    ROUND(AVG(f.rating), 2)     AS avg_rating,
+    COUNT(DISTINCT f.user_id)   AS active_users
+FROM "movielens"."public_gold"."fact_rating" AS f
+INNER JOIN "movielens"."public_gold"."dim_user" AS u ON u.user_id = f.user_id
+GROUP BY u.age_group
+  );
+[0m23:49:36.018121 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.rpt_ratings_by_month"
+[0m23:49:36.018121 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m23:49:36.019155 [debug] [Thread-4 (]: On model.movielens_dbt.rpt_ratings_by_month: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.rpt_ratings_by_month"} */
+
+  create view "movielens"."public_reporting"."rpt_ratings_by_month__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    DATE_TRUNC('month', d.full_date)::DATE  AS rating_month,
+    COUNT(*)                                AS rating_count,
+    ROUND(AVG(f.rating), 2)                 AS avg_rating,
+    COUNT(DISTINCT f.user_id)               AS active_users
+FROM "movielens"."public_gold"."fact_rating" AS f
+INNER JOIN "movielens"."public_gold"."dim_date" AS d ON d.date_key = f.date_key
+GROUP BY DATE_TRUNC('month', d.full_date)
+  );
+[0m23:49:36.019155 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m23:49:36.107219 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 0.088 seconds
+[0m23:49:36.109220 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.rpt_ratings_by_month"
+[0m23:49:36.110219 [debug] [Thread-4 (]: On model.movielens_dbt.rpt_ratings_by_month: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.rpt_ratings_by_month"} */
+alter table "movielens"."public_reporting"."rpt_ratings_by_month__dbt_tmp" rename to "rpt_ratings_by_month"
+[0m23:49:36.111218 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m23:49:36.112226 [debug] [Thread-4 (]: On model.movielens_dbt.rpt_ratings_by_month: COMMIT
+[0m23:49:36.113233 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.rpt_ratings_by_month"
+[0m23:49:36.113698 [debug] [Thread-4 (]: On model.movielens_dbt.rpt_ratings_by_month: COMMIT
+[0m23:49:36.115103 [debug] [Thread-4 (]: SQL status: COMMIT in 0.001 seconds
+[0m23:49:36.116112 [debug] [Thread-4 (]: Applying DROP to: "movielens"."public_reporting"."rpt_ratings_by_month__dbt_backup"
+[0m23:49:36.117129 [debug] [Thread-4 (]: Using postgres connection "model.movielens_dbt.rpt_ratings_by_month"
+[0m23:49:36.117129 [debug] [Thread-4 (]: On model.movielens_dbt.rpt_ratings_by_month: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.rpt_ratings_by_month"} */
+drop view if exists "movielens"."public_reporting"."rpt_ratings_by_month__dbt_backup" cascade
+[0m23:49:36.119116 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m23:49:36.120113 [debug] [Thread-4 (]: On model.movielens_dbt.rpt_ratings_by_month: Close
+[0m23:49:36.121626 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4C83A9C0>]}
+[0m23:49:36.122131 [info ] [Thread-4 (]: 29 of 29 OK created sql view model public_reporting.rpt_ratings_by_month ....... [[32mCREATE VIEW[0m in 0.13s]
+[0m23:49:36.123137 [debug] [Thread-4 (]: Finished running node model.movielens_dbt.rpt_ratings_by_month
+[0m23:49:36.200313 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.185 seconds
+[0m23:49:36.201314 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.183 seconds
+[0m23:49:36.202825 [debug] [Thread-1 (]: Using postgres connection "model.movielens_dbt.rpt_movie_ratings"
+[0m23:49:36.204830 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.rpt_ratings_by_age_group"
+[0m23:49:36.204830 [debug] [Thread-1 (]: On model.movielens_dbt.rpt_movie_ratings: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.rpt_movie_ratings"} */
+alter table "movielens"."public_reporting"."rpt_movie_ratings__dbt_tmp" rename to "rpt_movie_ratings"
+[0m23:49:36.205830 [debug] [Thread-3 (]: On model.movielens_dbt.rpt_ratings_by_age_group: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.rpt_ratings_by_age_group"} */
+alter table "movielens"."public_reporting"."rpt_ratings_by_age_group__dbt_tmp" rename to "rpt_ratings_by_age_group"
+[0m23:49:36.205830 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m23:49:36.206831 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m23:49:36.207830 [debug] [Thread-3 (]: On model.movielens_dbt.rpt_ratings_by_age_group: COMMIT
+[0m23:49:36.209830 [debug] [Thread-1 (]: On model.movielens_dbt.rpt_movie_ratings: COMMIT
+[0m23:49:36.209830 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.rpt_ratings_by_age_group"
+[0m23:49:36.209830 [debug] [Thread-1 (]: Using postgres connection "model.movielens_dbt.rpt_movie_ratings"
+[0m23:49:36.209830 [debug] [Thread-3 (]: On model.movielens_dbt.rpt_ratings_by_age_group: COMMIT
+[0m23:49:36.211334 [debug] [Thread-1 (]: On model.movielens_dbt.rpt_movie_ratings: COMMIT
+[0m23:49:36.212859 [debug] [Thread-3 (]: SQL status: COMMIT in 0.002 seconds
+[0m23:49:36.213854 [debug] [Thread-1 (]: SQL status: COMMIT in 0.002 seconds
+[0m23:49:36.214854 [debug] [Thread-3 (]: Applying DROP to: "movielens"."public_reporting"."rpt_ratings_by_age_group__dbt_backup"
+[0m23:49:36.215854 [debug] [Thread-1 (]: Applying DROP to: "movielens"."public_reporting"."rpt_movie_ratings__dbt_backup"
+[0m23:49:36.216855 [debug] [Thread-3 (]: Using postgres connection "model.movielens_dbt.rpt_ratings_by_age_group"
+[0m23:49:36.217853 [debug] [Thread-1 (]: Using postgres connection "model.movielens_dbt.rpt_movie_ratings"
+[0m23:49:36.217853 [debug] [Thread-3 (]: On model.movielens_dbt.rpt_ratings_by_age_group: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.rpt_ratings_by_age_group"} */
+drop view if exists "movielens"."public_reporting"."rpt_ratings_by_age_group__dbt_backup" cascade
+[0m23:49:36.217853 [debug] [Thread-1 (]: On model.movielens_dbt.rpt_movie_ratings: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "movielens_dbt", "target_name": "dev", "node_id": "model.movielens_dbt.rpt_movie_ratings"} */
+drop view if exists "movielens"."public_reporting"."rpt_movie_ratings__dbt_backup" cascade
+[0m23:49:36.219853 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m23:49:36.221875 [debug] [Thread-3 (]: On model.movielens_dbt.rpt_ratings_by_age_group: Close
+[0m23:49:36.222883 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.004 seconds
+[0m23:49:36.223882 [debug] [Thread-1 (]: On model.movielens_dbt.rpt_movie_ratings: Close
+[0m23:49:36.224883 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4C68AFC0>]}
+[0m23:49:36.225883 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd1fed6cd-d5e6-4399-8cae-d5a3c9bae47e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4C98F6B0>]}
+[0m23:49:36.225883 [info ] [Thread-3 (]: 28 of 29 OK created sql view model public_reporting.rpt_ratings_by_age_group ... [[32mCREATE VIEW[0m in 0.24s]
+[0m23:49:36.227881 [debug] [Thread-3 (]: Finished running node model.movielens_dbt.rpt_ratings_by_age_group
+[0m23:49:36.226882 [info ] [Thread-1 (]: 27 of 29 OK created sql view model public_reporting.rpt_movie_ratings .......... [[32mCREATE VIEW[0m in 0.24s]
+[0m23:49:36.228883 [debug] [Thread-1 (]: Finished running node model.movielens_dbt.rpt_movie_ratings
+[0m23:49:36.229880 [debug] [MainThread]: On master: COMMIT
+[0m23:49:36.229880 [debug] [MainThread]: Using postgres connection "master"
+[0m23:49:36.229880 [debug] [MainThread]: On master: COMMIT
+[0m23:49:36.231390 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m23:49:36.284537 [debug] [MainThread]: SQL status: COMMIT in 0.053 seconds
+[0m23:49:36.284537 [debug] [MainThread]: On master: Close
+[0m23:49:36.284537 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:49:36.285542 [debug] [MainThread]: Connection 'create_movielens_public_silver' was properly closed.
+[0m23:49:36.285542 [debug] [MainThread]: Connection 'create_movielens_public_gold' was properly closed.
+[0m23:49:36.285542 [debug] [MainThread]: Connection 'create_movielens_public_reporting' was properly closed.
+[0m23:49:36.286537 [debug] [MainThread]: Connection 'list_movielens_public_reporting' was properly closed.
+[0m23:49:36.286537 [debug] [MainThread]: Connection 'list_movielens_public_gold' was properly closed.
+[0m23:49:36.286537 [debug] [MainThread]: Connection 'list_movielens_public_silver' was properly closed.
+[0m23:49:36.286537 [debug] [MainThread]: Connection 'model.movielens_dbt.rpt_movie_ratings' was properly closed.
+[0m23:49:36.286537 [debug] [MainThread]: Connection 'model.movielens_dbt.fact_rating' was properly closed.
+[0m23:49:36.287536 [debug] [MainThread]: Connection 'model.movielens_dbt.rpt_ratings_by_age_group' was properly closed.
+[0m23:49:36.287536 [debug] [MainThread]: Connection 'model.movielens_dbt.rpt_ratings_by_month' was properly closed.
+[0m23:49:36.287536 [info ] [MainThread]: 
+[0m23:49:36.287536 [info ] [MainThread]: Finished running 5 table models, 14 data tests, 10 view models in 0 hours 0 minutes and 8.66 seconds (8.66s).
+[0m23:49:36.292044 [debug] [MainThread]: Command end result
+[0m23:49:36.328083 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\VLADO\Vladyslav\Nakonechnyi\DBS\week-9-10\1c\movielens_dbt\target\manifest.json
+[0m23:49:36.331083 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\VLADO\Vladyslav\Nakonechnyi\DBS\week-9-10\1c\movielens_dbt\target\semantic_manifest.json
+[0m23:49:36.335235 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\VLADO\Vladyslav\Nakonechnyi\DBS\week-9-10\1c\movielens_dbt\target\osi_document.json
+[0m23:49:36.343265 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\VLADO\Vladyslav\Nakonechnyi\DBS\week-9-10\1c\movielens_dbt\target\run_results.json
+[0m23:49:36.344273 [info ] [MainThread]: 
+[0m23:49:36.344273 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m23:49:36.345271 [info ] [MainThread]: 
+[0m23:49:36.345271 [info ] [MainThread]: Done. PASS=29 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=29
+[0m23:49:36.347318 [debug] [MainThread]: Command `dbt build` succeeded at 23:49:36.346270 after 12.38 seconds
+[0m23:49:36.347318 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E4A26C110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E49B91E20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017E49B92A80>]}
+[0m23:49:36.347318 [debug] [MainThread]: Flushing usage events
+[0m23:49:37.289561 [debug] [MainThread]: An error was encountered while trying to flush usage events
