@@ -14,7 +14,7 @@ clean-targets:
   - "dbt_packages"
 
 vars:
-  bronze_schema: public
+  bronze_schema: bronze
 
 models:
   movielens_dbt:
@@ -27,16 +27,3 @@ models:
     reporting:
       +materialized: view
       +schema: reporting
-
-northwind_dbt:
-  target: dev
-  outputs:
-    dev:
-      type: postgres
-      host: localhost
-      port: 5432
-      user: postgres
-      password: Huibobra888
-      dbname: northwind_dbt
-      schema: public
-      threads: 4

@@ -1,0 +1,63 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="white", pad=0.4, nodesep=0.5, ranksep=1.3, fontname="Helvetica", labelloc=t, fontsize=20, label="AmazonBooks – hviezdicová schéma (STAR), gold vrstva"];
+  node [shape=plain, fontname="Helvetica", fontsize=12];
+  edge [arrowhead=crow, arrowtail=tee, dir=both, color="#555555"];
+
+  fact [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#fff3d6">
+      <TR><TD BGCOLOR="#f0b429" COLSPAN="2"><B>fact_ratings</B></TD></TR>
+      <TR><TD ALIGN="LEFT">PK</TD><TD ALIGN="LEFT">rating_id INT</TD></TR>
+      <TR><TD ALIGN="LEFT">FK</TD><TD ALIGN="LEFT">user_key INT</TD></TR>
+      <TR><TD ALIGN="LEFT">FK</TD><TD ALIGN="LEFT">book_key INT</TD></TR>
+      <TR><TD ALIGN="LEFT">FK</TD><TD ALIGN="LEFT">date_key INT</TD></TR>
+      <TR><TD ALIGN="LEFT">FK</TD><TD ALIGN="LEFT">time_key INT</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">rating SMALLINT</TD></TR>
+    </TABLE>>];
+
+  user [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#e8f1fb">
+      <TR><TD BGCOLOR="#5b9bd5" COLSPAN="2"><B>dim_user</B> (SCD Type 2)</TD></TR>
+      <TR><TD ALIGN="LEFT">PK</TD><TD ALIGN="LEFT">user_key INT</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">user_id INT</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">first_name, last_name</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">age INT, gender</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">occupation VARCHAR</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">education_level VARCHAR</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">effective_from TIMESTAMP</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">effective_to TIMESTAMP</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">is_current BOOLEAN</TD></TR>
+    </TABLE>>];
+
+  book [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#e8f1fb">
+      <TR><TD BGCOLOR="#5b9bd5" COLSPAN="2"><B>dim_book</B> (SCD Type 1)</TD></TR>
+      <TR><TD ALIGN="LEFT">PK</TD><TD ALIGN="LEFT">book_key INT</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">isbn VARCHAR(30)</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">title VARCHAR(255)</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">author VARCHAR(255)</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">release_year INT</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">publisher VARCHAR(255)</TD></TR>
+    </TABLE>>];
+
+  date [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#e8f1fb">
+      <TR><TD BGCOLOR="#5b9bd5" COLSPAN="2"><B>dim_date</B></TD></TR>
+      <TR><TD ALIGN="LEFT">PK</TD><TD ALIGN="LEFT">date_key INT</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">full_date DATE</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">year, quarter, month</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">month_name, day</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">day_of_week, day_name</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">is_weekend BOOLEAN</TD></TR>
+    </TABLE>>];
+
+  time [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#e8f1fb">
+      <TR><TD BGCOLOR="#5b9bd5" COLSPAN="2"><B>dim_time</B></TD></TR>
+      <TR><TD ALIGN="LEFT">PK</TD><TD ALIGN="LEFT">time_key INT</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">full_time TIME</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">hour, minute, second</TD></TR>
+      <TR><TD ALIGN="LEFT"></TD><TD ALIGN="LEFT">time_of_day VARCHAR</TD></TR>
+    </TABLE>>];
+
+  user -> fact; book -> fact; date -> fact; time -> fact;
+}
